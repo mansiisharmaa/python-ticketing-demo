@@ -9,6 +9,7 @@ The original Python ticketing system is a private internal project built at 99 M
 1. Create a ticket with a sample subject and optional description. The demo assigns it an ID and sets its status to **Open**.
 2. Select a ticket and change its status to **In progress** or **Resolved**.
 3. Check the timestamped activity history. Reload the page to see the ticket and its updates persist in the same browser.
+4. Select **Reset demo** to clear your tickets and restore the original sample ticket and its history.
 
 This demo uses HTML, CSS, and JavaScript. Ticket data stays in browser storage. The demo has no server or account setup.
 
